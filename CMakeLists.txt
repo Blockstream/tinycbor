@@ -36,7 +36,8 @@ option(WITH_FREESTANDING "Compile TinyCBOR in C freestanding mode" OFF)
 if(WITH_FLOATING_POINT AND NOT WITH_FREESTANDING)
   option(WITH_CBOR2JSON "Compile code to convert from CBOR to JSON" ON)
   option(BUILD_EXAMPLES "Compile the TinyCBOR examples" OFF)
-  option(BUILD_TOOLS "Compile the TinyCBOR tools" ON)
+  # cbordump still passes a FILE to the MEMFILE-based JSON API
+  option(BUILD_TOOLS "Compile the TinyCBOR tools" OFF)
 endif()
 
 # Allow disabling installation when TinyCBOR is used via add_subdirectory().
