@@ -51,7 +51,7 @@ endmacro()
 # Include additional modules that are used unconditionally
 include(GNUInstallDirs)
 include(GenerateExportHeader)
-include(CheckLinkerFlag)
+# include(CheckLinkerFlag)
 include(CheckSymbolExists)
 include(CheckCSourceCompiles)
 
@@ -195,6 +195,7 @@ target_include_directories(tinycbor
 
 tinycbor_install(FILES
   ${PROJECT_SOURCE_DIR}/src/cbor.h
+  ${PROJECT_SOURCE_DIR}/src/cborjson.h
   ${PROJECT_BINARY_DIR}/tinycbor-version.h
   ${PROJECT_BINARY_DIR}/tinycbor-export.h
   DESTINATION ${CMAKE_INSTALL_INCLUDEDIR}/tinycbor
